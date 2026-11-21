@@ -8,7 +8,9 @@ updates:
     - date: "2026-07-06"
       note: "Working script with ontoenv==0.5 and shifty==0.2.4"
     - date: "2026-11-20"
-      note: "Updated for ontoenv 0.7 and pyshifty 0.7.0a1: `get_closure` now returns a read-only view, so the script uses `copy_closure`"
+      note: "Updated for ontoenv 0.7 and pyshifty 0.7.0a1: `get_closure` returned a read-only view at the time, so the script used `copy_closure`"
+    - date: "2026-11-21"
+      note: "Updated for ontoenv 0.7.0rc2: `get_closure` now works directly with shifty!"
 ---
 
 My [`ontoenv`](https://ontoenv.gtf.fyi) and [`shifty`](`https://pyshifty.gtf.fyi`) projects
@@ -53,7 +55,7 @@ resolution of the ontology dependencies.
 # /// script
 # dependencies = [
 #    "rdflib",
-#    "ontoenv>=0.7.0rc1",
+#    "ontoenv>=0.7.0rc2",
 #    "pyshifty>=0.7.0a1"
 #   ]
 #  python = ">=3.10"
