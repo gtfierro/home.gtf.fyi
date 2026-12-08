@@ -1,0 +1,9 @@
+[server]
+data_dir = ".acquirium"
+exact_only = true
+
+# new stuff for this driver
+[[drivers]]
+spec = "level_driver.py:TankLevelDriver"
+source_id = "demo-tank" # we can choose whatever we want here
+interval = 1.0  # call read() every second
